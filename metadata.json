@@ -1,0 +1,6 @@
+{
+  "name": "Helios Atlas — Interactive Solar System & Planet Explorer",
+  "description": "Interactive educational Solar System and 3D guided planet exploration experience covering all eight planets with spacecraft-sourced landmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
